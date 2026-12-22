@@ -30,14 +30,20 @@ Keep the matching branch site's entry in sync.
 The initial catalog comes from the public profiles of `synctune-io`,
 `synctune-open`, `synctune-music`, `synctune-edu`, `synctune-customers`,
 `synctune-gaming`, `synctune-finance`, `open-sales-engineering`, and `mbianchidev`.
+It also covers public work from `denote-io`, `moguri-dev`, `fire-tools-inc`,
+`mbianchiutils`, `mbianchidemos` and `pull-request-wars-fluxcd`. Refresh it from
+the [`mbianchidev` profile](https://github.com/mbianchidev/mbianchidev), the
+organization profiles and each project's own README. When they disagree on
+status or features, follow the project's README. Group plugins, demos and
+unstarted placeholder repositories in one card instead of listing each one.
 
 [Open Sales Engineering](https://github.com/open-sales-engineering) is the
 seventh branch, at `https://open-sales-engineering.synctune.it`. Keep its
 home-page route, company-page link, directory filter/group and footer entry in
 sync. Its public organization profile introduces Open Field Engineer, a
-provider-neutral workbench for pre-sales and post-sales. The source is currently
-private: link to the project section on the branch website, not a private
-repository or documentation URL. This repository does not rebuild that site.
+provider-neutral workbench for pre-sales and post-sales. Its source is public:
+link the project section on the branch website first and the repository second.
+This repository does not rebuild that site.
 
 Porto, SendBox, SendBox Fleet, Stainless, Denote and Moguri live in their own
 organizations: `porto-containers`, `sendbox-dev`, `stainless-browser`,
@@ -71,6 +77,11 @@ their independent identities. The project websites use these destinations:
 - Stainless: `https://stainless.synctune.it`
 - Fiscal Fox: `https://fiscal-fox.synctune.it`
 - b143ck.music: `https://b143ck.synctune.it`
+- Studio Duo: `https://studio-duo.synctune.it`
+- yt2karaoke: `https://yt2karaoke.synctune.it`
+- Track2Stem: `https://track2stem.synctune.it`
+- 2DnD: `https://2dnd.synctune.it` (the game is at `/game.html`)
+- FIRE Tools: `https://fire-tools-inc.synctune.it` (the demo is at `/demo/`)
 
 These domains are intentional even before their websites are deployed. Keep
 them linked from the home, company and portfolio pages. This repository does
