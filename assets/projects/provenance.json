@@ -336,5 +336,15 @@
     "revision": "1a3636da43d9122cee1f6e3a9dc8e2bba28063fe",
     "source": "docs/assets/logo.svg",
     "notice": "assets/projects/licenses/sendbox-fleet-LICENSE.txt"
+  },
+  {
+    "project": "Moguri",
+    "asset": "assets/projects/moguri-approval.webp",
+    "sha256": "99004085dad40f85b8376cde121be61cab272c04093c02389d1a10522bc61d80",
+    "license": "MIT",
+    "repo": "moguri-dev/moguri.synctune.it",
+    "revision": "167b24e91967651752a886474fc64b54a0852fd7",
+    "source": "assets/screenshots/moguri-approval.webp",
+    "notice": "assets/projects/licenses/moguri-LICENSE.txt"
   }
 ]

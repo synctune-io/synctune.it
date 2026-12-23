@@ -282,6 +282,17 @@ p + p {
   background: var(--signal);
 }
 
+.light .button {
+  border-color: var(--ink);
+  color: var(--paper);
+  background: var(--ink);
+}
+
+.light .button:hover {
+  color: var(--ink);
+  background: var(--paper);
+}
+
 .text-link {
   display: inline-flex;
   align-items: center;
@@ -421,6 +432,33 @@ p + p {
 
 .section-heading > p {
   max-width: 36ch;
+}
+
+.featured-lead {
+  display: grid;
+  grid-template-columns: 1.35fr 1fr;
+  gap: 40px;
+  align-items: center;
+  margin-bottom: 56px;
+}
+
+.featured-shot {
+  display: block;
+  border-top: 4px solid var(--signal);
+}
+
+.featured-shot img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.featured-lead .meta {
+  margin: 16px 0 0;
+}
+
+.featured-lead .text-link {
+  margin-top: 0;
 }
 
 .featured-grid {
@@ -801,6 +839,7 @@ input[type="search"] {
 }
 
 @media (max-width: 1000px) {
+  .featured-lead,
   .hero {
     grid-template-columns: 1fr;
     align-items: start;
