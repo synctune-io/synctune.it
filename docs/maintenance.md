@@ -81,7 +81,7 @@ their independent identities. The project websites use these destinations:
 - yt2karaoke: `https://yt2karaoke.synctune.it`
 - Track2Stem: `https://track2stem.synctune.it`
 - 2DnD: `https://2dnd.synctune.it` (the game is at `/game.html`)
-- FIRE Tools: `https://fire-tools-inc.synctune.it` (the demo is at `/demo/`)
+- FIRE Tools: `https://fire-tools.synctune.it` (the demo is at `/demo/`)
 
 These domains are intentional even before their websites are deployed. Keep
 them linked from the home, company and portfolio pages. This repository does
