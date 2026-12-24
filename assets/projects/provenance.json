@@ -71,7 +71,7 @@
     "asset": "assets/projects/engineering-interviews.svg",
     "sha256": "b8e64466796bee1cf48b4728efd114260ba8503e5ca34462018e86f2f4995dd2",
     "license": "AGPL-3.0",
-    "repo": "mbianchidev/engineering-interviews",
+    "repo": "synctune-edu/engineering-interviews",
     "revision": "fa090d456636cd2aac57f04e17a97ced4e48d392",
     "source": "app/icon.svg",
     "notice": "assets/projects/licenses/engineering-interviews-LICENSE.txt"
