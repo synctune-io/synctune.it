@@ -51,7 +51,7 @@
     "asset": "assets/projects/track2stem.svg",
     "sha256": "39999afb63162719a06f13c6e116d798bceb2eabe8e67ddc9a297e90b851adfd",
     "license": "MIT",
-    "repo": "mbianchidev/track2stem",
+    "repo": "synctune-music/track2stem",
     "revision": "f9e41f8e9ca63324c5698d88a9e1c809acb72753",
     "source": "frontend/public/favicon.svg",
     "notice": "assets/projects/licenses/track2stem-LICENSE.txt"
@@ -61,7 +61,7 @@
     "asset": "assets/projects/anytrack-converter.svg",
     "sha256": "45cac8e6d8e559b9f6ce660e569038dd67884e301a70a7327a690fe160a8b94d",
     "license": "MIT",
-    "repo": "mbianchidev/anytrack-converter",
+    "repo": "synctune-music/anytrack-converter",
     "revision": "0dbc28c87d1e450e9df56a73dd0b64191466e18a",
     "source": "frontend/public/favicon.svg",
     "notice": "assets/projects/licenses/anytrack-converter-LICENSE.txt"
@@ -126,7 +126,7 @@
     "asset": "assets/projects/open-playlist-engine.svg",
     "sha256": "36c9bf7ba0b0407db88ce757c392ba4e495446353884a4266ca9b610e8423599",
     "license": "MIT",
-    "repo": "mbianchidev/open-playlist-engine",
+    "repo": "synctune-music/open-playlist-engine",
     "revision": "08bc1a0f8ba39e01fa7df1a71a66527d7b5da959",
     "source": "docs/assets/mark.svg",
     "notice": "assets/projects/licenses/open-playlist-engine-LICENSE.txt"
@@ -219,7 +219,7 @@
     "asset": "assets/projects/etcqlite.svg",
     "sha256": "9e82859e28e710e16348f6631312cd26d05ced03786fcfcf0428473fb665542f",
     "license": "MIT",
-    "repo": "mbianchidev/etcqlite",
+    "repo": "synctune-open/etcqlite",
     "revision": "bac5543270c01e183f4853c7130faadd74ef8467",
     "source": "docs/assets/logo.svg",
     "notice": "assets/projects/licenses/etcqlite-LICENSE.txt"
@@ -266,7 +266,7 @@
     "asset": "assets/projects/yt2karaoke.svg",
     "sha256": "2eb9eb8fc52d9aea715be4534adf8aac2ae582a3aacf52aa53bf6cdcdb0bcbaa",
     "license": "MIT",
-    "repo": "mbianchidev/yt2karaoke",
+    "repo": "synctune-music/yt2karaoke",
     "revision": "5fe91dd2a264f67ea57359be22b9199ee5ab886c",
     "source": "src/yt2karaoke/player/static/favicon.svg",
     "notice": "assets/projects/licenses/yt2karaoke-LICENSE.txt"
@@ -286,7 +286,7 @@
     "asset": "assets/projects/every-music.svg",
     "sha256": "e05a1bbb7accae885cebc86e67a85799964d40eb3814cc7a538fd16cb919d7ab",
     "license": "Apache-2.0",
-    "repo": "mbianchidev/every-music",
+    "repo": "synctune-music/every-music",
     "revision": "f9cc6ebc563598c71433596bd6a5b5c8e74fa591",
     "source": "frontend/brand/app-icon.svg",
     "notice": "assets/projects/licenses/every-music-LICENSE.txt"
@@ -322,7 +322,7 @@
     "asset": "assets/projects/sql-not-so-lite.svg",
     "sha256": "50cd380e8bb62470c8738eb58ae3c5d140bfaa9deb8e85a85a77455f723d46f9",
     "license": "MIT",
-    "repo": "mbianchidev/sql-not-so-lite",
+    "repo": "synctune-open/sql-not-so-lite",
     "revision": "66e2c1e563bb14fd50ddf558dc44a04c3d0d6539",
     "source": "docs/assets/logo.svg",
     "notice": "assets/projects/licenses/sql-not-so-lite-LICENSE.txt"
