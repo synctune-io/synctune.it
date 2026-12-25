@@ -191,7 +191,7 @@
     "asset": "assets/projects/studio-duo.svg",
     "sha256": "94c810802b38a5df1514e7f981165c8003e0cee5d9ae4b2eea32adec924db2fb",
     "license": "AGPL-3.0",
-    "repo": "mbianchidev/studio-duo",
+    "repo": "synctune-music/studio-duo",
     "revision": "bf853019806303eaadd1c179dca4c1fa8bc49286",
     "source": "assets/branding/studio-duo-icon.svg",
     "notice": "assets/projects/licenses/studio-duo-AGPL-3.0.txt"
@@ -276,7 +276,7 @@
     "asset": "assets/projects/find-concerts.svg",
     "sha256": "029f8fbe4d7bfbe17fcc2d8ab33f491a2e5fd1cc1133e5552f69dcbfd9043b99",
     "license": "Apache-2.0",
-    "repo": "mbianchidev/find-concerts-io",
+    "repo": "synctune-music/find-concerts-io",
     "revision": "144cc71342fc7cb4859ebe14e5b5b40416cf7bb5",
     "source": "public/mark.svg",
     "notice": "assets/projects/licenses/find-concerts-LICENSE.txt"

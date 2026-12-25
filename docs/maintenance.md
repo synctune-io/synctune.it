@@ -128,7 +128,7 @@ not the Synctune branch symbols. The branch symbols still identify the branches.
   `3819075aa8d267ff250ce76740084414cd6f1466`. Its MIT notice is retained in
   `assets/projects/licenses/moguri-LICENSE.txt`.
 - `assets/projects/studio-duo.svg` is an unmodified copy of
-  `assets/branding/studio-duo-icon.svg` from `mbianchidev/studio-duo` at commit
+  `assets/branding/studio-duo-icon.svg` from `synctune-music/studio-duo` at commit
   `bf853019806303eaadd1c179dca4c1fa8bc49286`. The supplied AGPL-3.0 license is
   retained in `assets/projects/licenses/studio-duo-AGPL-3.0.txt`, alongside the
   editable SVG itself.
